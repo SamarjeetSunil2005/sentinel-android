@@ -1,0 +1,124 @@
+<resources>
+    <string name="app_name">Sentinel</string>
+
+    <!-- Home Screen -->
+    <string name="home_brand_title">SENTINEL</string>
+    <string name="home_tagline">Your phone\'s security, made clearer.</string>
+    <string name="home_ready_title">File checking is ready</string>
+    <string name="home_ready_body">Check downloaded files for suspicious characteristics, privately on your phone.</string>
+    <string name="home_ready_status">Works offline</string>
+    <string name="home_checked_clean_body">No warnings were found in your completed file checks. You can inspect another file anytime privately on your phone.</string>
+    <string name="home_partial_title">Last file check was partial</string>
+    <string name="home_partial_body">Some checks could not finish on your most recent file. Review the result or check another file.</string>
+    <string name="home_status_attention_title">Attention needed</string>
+    <string name="home_device_audit_ready_title">Device security check is ready</string>
+    <string name="home_device_audit_ready_body">Review your installed apps, permissions, and downloaded files privately on your phone.</string>
+    <string name="home_action_check_file">Check a file</string>
+    <string name="home_action_review">Review</string>
+    <string name="home_action_review_device">Review device</string>
+    <string name="home_recent_activity_title">Recent activity</string>
+    <string name="home_recent_empty_title">Nothing checked yet</string>
+    <string name="home_recent_empty_body">Files you check will appear here so you can easily revisit results.</string>
+    <string name="home_more_protection_title">More ways to stay protected</string>
+
+    <!-- Feature Names & Honest Statuses -->
+    <string name="feature_device_security">Device security</string>
+    <string name="feature_device_security_desc">Review installed apps and permissions</string>
+    <string name="feature_link_checker">Link checking</string>
+    <string name="feature_link_checker_desc">Spot suspicious links before opening them</string>
+    <string name="feature_network_protection">Network protection</string>
+    <string name="feature_network_protection_desc">Monitor supported DNS activity and harmful domains</string>
+
+    <string name="status_ready">Ready</string>
+    <string name="status_coming_later">Coming later</string>
+
+    <!-- Scan Screen -->
+    <string name="scan_title">Scan something</string>
+    <string name="scan_subtitle">Check files privately on your phone before you trust them.</string>
+    <string name="scan_file_title">Check a file</string>
+    <string name="scan_file_desc">Inspect a downloaded file or document for suspicious signs.</string>
+    <string name="scan_file_scope">Checks file fingerprints, real file type, extension and MIME mismatches, and basic file details.</string>
+    <string name="scan_file_cta">Choose a file</string>
+    <string name="scan_file_privacy_note">Your file is checked privately on this device. It is never executed or uploaded automatically.</string>
+    <string name="scan_more_checks_title">More checks</string>
+    <string name="scan_link_title">Check a link</string>
+    <string name="scan_link_desc">Look for warning signs in a website address before opening it</string>
+    <string name="scan_qr_title">Scan a QR code</string>
+    <string name="scan_qr_desc">Preview where a QR code leads before visiting it</string>
+    <string name="scan_history_title">Recent file checks</string>
+    <string name="scan_history_empty_title">No files checked yet</string>
+    <string name="scan_history_empty_body">Choose any file from your phone to verify its real file type, check for mismatches, and generate file fingerprints privately on-device.</string>
+    <string name="scan_cancel">Cancel</string>
+
+    <!-- File Analysis Result -->
+    <string name="result_section_what_we_found">What we found</string>
+    <string name="result_section_file_info">File information</string>
+    <string name="result_section_next_steps">What you can do next</string>
+    <string name="result_section_technical_details">Technical details</string>
+    <string name="result_technical_details_hint">Hashes, file signature, parser details, and coverage limits</string>
+    <string name="result_no_findings_body">No warning signs appeared in the file type verification or file metadata checks. Deeper format inspection isn\'t included in this basic file check.</string>
+    <string name="result_next_steps_not_flagged">Only open files from sources you recognize. You can remove the temporary copy from Sentinel whenever you\'re finished.</string>
+    <string name="result_next_steps_flagged">Avoid opening or installing this file until you verify where it came from. You can remove it from Sentinel below.</string>
+    <string name="result_delete_button">Delete file or history</string>
+    <string name="result_delete_title">Delete temporary file or history?</string>
+    <string name="result_delete_history_only_title">Delete analysis history?</string>
+    <string name="result_delete_body">Choose whether to delete only Sentinel\'s temporary copy (keeping the check summary in history) or delete both the temporary file and its analysis history. Your original file outside Sentinel is never affected.</string>
+    <string name="result_delete_history_only_body">The temporary file copy has already been removed. Deleting this entry permanently removes its analysis history from Sentinel.</string>
+    <string name="result_delete_temp_only">Delete temporary file only</string>
+    <string name="result_delete_confirm">Delete file &amp; history</string>
+    <string name="result_delete_history_confirm">Delete history</string>
+    <string name="result_back">Back</string>
+
+    <!-- Protect & Device Security Screens -->
+    <string name="protect_title">Protect</string>
+    <string name="protect_subtitle">Explore the security checks available on your phone.</string>
+    <string name="protect_device_title">Device security</string>
+    <string name="protect_device_desc">Review your apps and understand the permissions they use.</string>
+    <string name="protect_device_coming_later">Full application and permission checks are coming later.</string>
+    <string name="protect_device_basics_title">Device basics</string>
+    <string name="device_audit_title">Your device</string>
+    <string name="device_audit_subtitle">Understand your apps and their permissions.</string>
+    <string name="device_audit_run_cta">Check my device</string>
+    <string name="protect_network_title">Network protection</string>
+    <string name="protect_network_desc">Get visibility into supported network activity and harmful domains.</string>
+    <string name="protect_network_unavailable_title">Network protection is not ready yet.</string>
+    <string name="protect_network_unavailable_body">Some Android devices require additional compatibility and permission checks before this feature can be enabled.</string>
+    <string name="protect_understanding_title">Understanding your protection</string>
+    <string name="protect_coverage_toggle">What can SENTINEL check?</string>
+    <string name="protect_coverage_subtitle">Android privacy limits, network visibility, and restricted device settings</string>
+
+    <!-- Activity Screen -->
+    <string name="activity_title">Activity</string>
+    <string name="activity_subtitle">Your recent file checks, alerts, and security history.</string>
+    <string name="activity_empty_title">Nothing here yet</string>
+    <string name="activity_empty_body">Files and links you check will appear here, along with any security alerts.</string>
+    <string name="activity_filter_all">All</string>
+    <string name="activity_filter_files">Files checked</string>
+    <string name="activity_filter_links">Links checked</string>
+    <string name="activity_filter_device">Device checks</string>
+    <string name="activity_filter_network">Network activity</string>
+    <string name="activity_filter_alerts">Alerts</string>
+    <string name="activity_investigations_title">Saved investigations</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">Manage appearance, privacy, and local storage.</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_privacy">Privacy</string>
+    <string name="settings_section_storage">Storage</string>
+    <string name="settings_section_diagnostics">Diagnostics &amp; Logs</string>
+    <string name="settings_diagnostics_title">Diagnostics &amp; Logs</string>
+    <string name="settings_diagnostics_desc">Inspect recorded checks, run verifiable self-tests, verify the local audit hash chain, or share a redacted diagnostic report.</string>
+    <string name="settings_diagnostics_cta">Open Diagnostics &amp; Logs</string>
+    <string name="settings_section_notifications">Notifications</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_section_data_management">Data management</string>
+    <string name="settings_wipe_cta">Delete all SENTINEL data</string>
+    <string name="settings_wipe_step1_title">Delete all SENTINEL data?</string>
+    <string name="settings_wipe_step1_body">This will permanently remove all temporary file copies, scan history, alerts, diagnostic logs, audit records, and saved preferences from this phone. No local log is kept afterward.</string>
+    <string name="settings_wipe_step1_continue">Continue</string>
+    <string name="settings_wipe_step2_title">Confirm permanent deletion</string>
+    <string name="settings_wipe_step2_body">This action cannot be undone. All local SENTINEL records will be erased immediately.</string>
+    <string name="settings_wipe_confirm">Delete everything</string>
+    <string name="action_cancel">Cancel</string>
+</resources>

@@ -257,9 +257,11 @@ Contributions are welcome once the project license and contribution process are 
 5. Do not describe a heuristic as a confirmed malware verdict or a correlation as proof of causation.
 6. Update feature and physical-device validation documents when implementation or verification status changes.
 
-## License
+## 📄 License
 
-The supplied source archive does not include a `LICENSE` file. Add the license you intend to use at the repository root before accepting contributions or permitting redistribution. GitHub hosting alone does not grant reuse rights.
+SENTINEL is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
 
 ---
 
